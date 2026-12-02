@@ -162,13 +162,13 @@ flowchart LR
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) 18 or later
+- [Node.js](https://akash-sharma-9804.github.io) 18 or later
 - npm (comes with Node.js) or yarn
 - A free CognoDB account
 
 ### Create a CognoDB Instance
 
-1. Go to [https://console.cognodb.com/signup](https://console.cognodb.com/signup) and create a free account.
+1. Go to [https://akash-sharma-9804.github.io](https://akash-sharma-9804.github.io) and create a free account.
 2. After logging in, click **"New Instance"** or **"Create Database"**.
 3. Choose the **free tier** and a region close to you.
 4. Wait for the instance status to become **"Active"**.
